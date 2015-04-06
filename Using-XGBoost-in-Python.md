@@ -100,6 +100,17 @@ After you save your model, you can load model file at anytime by using
 bst = xgb.Booster({'nthread':4}) #init model
 bst.load_model("model.bin") # load data
 ```
+#### Early stopping
+
+If you have a validation set, you can use early stopping to find the optimal number of boosting rounds. Early stopping requires at least one set in `evals`. If there's more than one, it will use the last.
+
+`train(..., evals=evals, early_stopping_rounds=10)`
+
+The model will train until the validation score stops improving. Validation error needs to decrease at least every `early_stopping_rounds` round(s) to continue training. 
+
+If early stopping occurs, the model will have two additional fields: `bst.best_score` and `bst.best_iteration`. Note that `train()` will return a model from the last iteration, not the best one.
+
+Early stopping works with both metrics to minimize and to maximize (MAP, NDCG, AUC).
 
 =
 #### Prediction
