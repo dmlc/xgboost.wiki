@@ -108,7 +108,7 @@ If you have a validation set, you can use early stopping to find the optimal num
 
 `train(..., evals=evals, early_stopping_rounds=10)`
 
-The model will train until the validation score stops improving. Validation error needs to decrease at least every `early_stopping_rounds` round(s) to continue training. 
+The model will train until the validation score stops improving. Validation error needs to decrease at least every `early_stopping_rounds` to continue training. 
 
 If early stopping occurs, the model will have two additional fields: `bst.best_score` and `bst.best_iteration`. Note that `train()` will return a model from the last iteration, not the best one.
 
