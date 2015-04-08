@@ -10,14 +10,14 @@ This page will introduce XGBoost Python module, including:
 A [walk through python example](https://github.com/tqchen/xgboost/blob/master/demo/guide-python) for UCI Mushroom dataset is provided.
 
 =
-#### Import
+#### Install
 
-To import XGBoost, you need to set XGBoost python folder into python path, like this
-```python
-import sys
-sys.path.append('../python/')
+To install XGBoost, you need to run `make` in the root directory of the project and then in the `wrappers` directory run 
+
+```shell
+python setup.py install
 ```
-Then import the module
+Then import the module in Python as usual
 ```python
 import xgboost as xgb
 ```
