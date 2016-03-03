@@ -1,1 +1,1 @@
-This page has been moved to https://github.com/dmlc/xgboost/blob/master/doc/README.md
+For latest documentation, please refer to http://xgboost.readthedocs.org/en/latest/index.html
