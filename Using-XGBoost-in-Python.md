@@ -1,1 +1,1 @@
-This page has been moved to https://github.com/dmlc/xgboost/blob/master/doc/python/python_intro.md
+This page has been moved to https://github.com/dmlc/xgboost/blob/master/doc/python/python_intro.rst
