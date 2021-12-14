@@ -1,1 +1,0 @@
-This page has been moved to https://github.com/dmlc/xgboost/tree/master/demo/binary_classification
