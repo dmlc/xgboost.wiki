@@ -1,1 +1,0 @@
-This page is moved to https://github.com/dmlc/xgboost/blob/master/doc/parameter.rst
